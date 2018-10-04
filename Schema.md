@@ -28,14 +28,11 @@ column name     | data type | details
 `plays `        | integer | not null, default 0
 `release_yr`    | integer | not null
 `artist_id `    | integer | not null, indexed
-`album_id `     | integer | not null, indexed, unique
-`playlist_id`   | integer | not null, indexed
+`album_id `     | integer | not null, indexed
 * index on title
 * index on artist_id
-* index on playlist_id
-* index on album_id ```unique: true``` <br>
-```artist_id``` references ```artist``` <br>
-```playlist_id``` references ```playlist```<br>
+* index on album_id  <br>
+```artist_id``` references ```artist```<br>
 ```album_id``` references ```album```
 --- 
 
@@ -45,11 +42,8 @@ column name     | data type | details
 `id `           | integer   | not null, primary key
 `title  `       | string    | not null, indexed, unique
 `artist_id `    | integer   | not null, indexed
-`playlist_id`   | integer   | not null, indexed
-`session_token` | string    | not null, indexed, unique
-* index on album_id ```unique: true```
-* index on playlist_id
-* index on email ```unique: true```
+`
+* index on artist_id
 --- 
 
 ## `playlists`
@@ -74,19 +68,6 @@ column name     | data type | details
 * index on playlist_id
 * index on song_id <br>
 ```playlist_id``` references ```playlists``` <br>
-```song_id``` references ```songs```
---- 
-
-## `albums_songs`
-column name     | data type | details
-----------------|-----------|-----------------------
-`id `           | integer   | not null, primary key
-`album_id`      | integer   | not null, indexed
-`song_id`       | integer   | not null, indexed
-
-* index on album_id
-* index on song_id <br>
-```album_id``` references ```albums``` <br>
 ```song_id``` references ```songs```
 --- 
 
