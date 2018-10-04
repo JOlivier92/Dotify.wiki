@@ -112,7 +112,7 @@ column name     | data type | details
 ```artist_id``` references ```artists```
 --- 
 
-## `saved_albums`
+## `albums_saves`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `           | integer   | not null, primary key
@@ -125,7 +125,7 @@ column name     | data type | details
 ```album_id``` references ```albums```
 --- 
 
-## `saved_songs`
+## `songs_saves`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `           | integer   | not null, primary key
