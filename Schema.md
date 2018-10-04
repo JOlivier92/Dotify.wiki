@@ -42,8 +42,8 @@ column name     | data type | details
 `id `           | integer   | not null, primary key
 `title  `       | string    | not null, indexed, unique
 `artist_id `    | integer   | not null, indexed
-`
-* index on artist_id
+* index on artist_id <br>
+```artist_id``` references ```artists```
 --- 
 
 ## `playlists`
