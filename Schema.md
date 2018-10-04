@@ -111,3 +111,29 @@ column name     | data type | details
 ```follower_id``` references ```users``` <br>
 ```artist_id``` references ```artists```
 --- 
+
+## `saved_albums`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `           | integer   | not null, primary key
+`follower_id`   | integer   | not null, indexed
+`album_id`      | integer   | not null, indexed
+
+* index on follower_id
+* index on album_id <br>
+```follower_id``` references ```users``` <br>
+```album_id``` references ```albums```
+--- 
+
+## `saved_songs`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `           | integer   | not null, primary key
+`follower_id`   | integer   | not null, indexed
+`song_id`       | integer   | not null, indexed
+
+* index on follower_id
+* index on song_id <br>
+```follower_id``` references ```users``` <br>
+```song_id``` references ```songs```
+--- 
