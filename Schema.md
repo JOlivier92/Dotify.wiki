@@ -17,7 +17,7 @@ column name     | data type | details
 `id `           | integer   | not null, primary key
 `name  `        | string    | not null, indexed
 ` bio `         | text      |
-` listens `     | integer   | not null, default 0
+` plays `     | integer   | not null, default 0
 * index on name
 ---
 ## `songs`
