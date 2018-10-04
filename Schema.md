@@ -16,6 +16,7 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id `           | integer   | not null, primary key
 `name  `        | string    | not null, indexed
+` bio `         | text      |
 ` listens `     | integer   | not null, default 0
 * index on name
 ---
@@ -51,7 +52,6 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id `           | integer   | not null, primary key
 `name`          | string    | not null, indexed
-`description`   | text      | not null
 `creator_id  `  | integer   | not null, indexed, unique
 * index on name
 * index on creator_id <br>
