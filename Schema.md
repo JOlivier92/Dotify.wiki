@@ -1,3 +1,5 @@
+# Dotify Schema
+---
 ## `users`
 column name     | data type | details
 ----------------|-----------|-----------------------
