@@ -41,7 +41,7 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `           | integer   | not null, primary key
-`title  `       | string    | not null, indexed, unique
+`title  `       | string    | not null, indexed
 `artist_id `    | integer   | not null, indexed
 * index on artist_id <br>
 ```artist_id``` references ```artists```
@@ -52,7 +52,7 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id `           | integer   | not null, primary key
 `name`          | string    | not null, indexed
-`creator_id  `  | integer   | not null, indexed, unique
+`creator_id  `  | integer   | not null, indexed
 * index on name
 * index on creator_id <br>
 ```creator_id``` references ```users```
