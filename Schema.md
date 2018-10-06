@@ -8,9 +8,9 @@ column name     | data type | details
 `email `          | string    | not null, indexed, unique
 `password_digest` | string    | not null
 `session_token`   | string    | not null, indexed, unique
-* index on username ```unique: true```
-* index on session_token ```unique: true```
-* index on email ```unique: true```
+* index on ```username unique: true```
+* index on ```session_token unique: true```
+* index on ```email unique: true```
 
 --- 
 ## `artists `
@@ -20,7 +20,7 @@ column name     | data type | details
 `name  `        | string    | not null, indexed
 ` bio `         | text      |
 ` plays `     | integer   | not null, default 0
-* index on name
+* index on ```name```
 ---
 ## `songs`
 column name     | data type | details
@@ -32,9 +32,9 @@ column name     | data type | details
 `release_yr`    | integer | not null
 `artist_id `    | integer | not null, indexed
 `album_id `     | integer | not null, indexed
-* index on title
-* index on artist_id
-* index on album_id  <br>
+* index on ```title```
+* index on ```artist_id```
+* index on ```album_id``` <br>
 ```artist_id``` references ```artist```<br>
 ```album_id``` references ```album```
 --- 
@@ -45,7 +45,7 @@ column name     | data type | details
 `id `           | integer   | not null, primary key
 `title  `       | string    | not null, indexed
 `artist_id `    | integer   | not null, indexed
-* index on artist_id <br>
+* index on ```artist_id``` <br>
 ```artist_id``` references ```artists```
 --- 
 
@@ -55,8 +55,8 @@ column name     | data type | details
 `id `           | integer   | not null, primary key
 `name`          | string    | not null, indexed
 `creator_id  `  | integer   | not null, indexed
-* index on name
-* index on creator_id <br>
+* index on ```name```
+* index on ```creator_id``` <br>
 ```creator_id``` references ```users```
 --- 
 
@@ -67,8 +67,8 @@ column name     | data type | details
 `playlist_id`   | integer   | not null, indexed
 `song_id`       | integer   | not null, indexed
 
-* index on playlist_id
-* index on song_id <br>
+* index on ```[playlist_id, song_id]```
+* index on ```[song_id, playlist_id]``` <br>
 ```playlist_id``` references ```playlists``` <br>
 ```song_id``` references ```songs```
 --- 
@@ -80,8 +80,8 @@ column name     | data type | details
 `follower_id`   | integer   | not null, indexed
 `followee_id`   | integer   | not null, indexed
 
-* index on follower_id
-* index on followee_id <br>
+* index on ```[follower_id, followee_id]```
+* index on ```followee_id``` <br>
 ```follower_id``` references ```users``` <br>
 ```followee_id``` references ```users```
 --- 
@@ -93,8 +93,8 @@ column name     | data type | details
 `follower_id`   | integer   | not null, indexed
 `playlist_id`   | integer   | not null, indexed
 
-* index on follower_id
-* index on playlist_id <br>
+* index on ```[playlist_id, follower_id]```
+* index on ```follower_id```<br>
 ```follower_id``` references ```users``` <br>
 ```playlist_id``` references ```playlists```
 --- 
@@ -106,8 +106,8 @@ column name     | data type | details
 `follower_id`   | integer   | not null, indexed
 `artist_id`     | integer   | not null, indexed
 
-* index on follower_id
-* index on artist_id <br>
+* index on ```follower_id```
+* index on ```artist_id``` <br>
 ```follower_id``` references ```users``` <br>
 ```artist_id``` references ```artists```
 --- 
@@ -119,8 +119,9 @@ column name     | data type | details
 `follower_id`   | integer   | not null, indexed
 `album_id`      | integer   | not null, indexed
 
-* index on follower_id
-* index on album_id <br>
+* index on ```[user_id, album_id]```
+* index on ```:album_id``` 
+<br>
 ```follower_id``` references ```users``` <br>
 ```album_id``` references ```albums```
 --- 
@@ -132,8 +133,8 @@ column name     | data type | details
 `follower_id`   | integer   | not null, indexed
 `song_id`       | integer   | not null, indexed
 
-* index on follower_id
-* index on song_id <br>
+* index on ```[follower_id, song_id]```
+* index on ```song_id``` <br>
 ```follower_id``` references ```users``` <br>
 ```song_id``` references ```songs```
 --- 
