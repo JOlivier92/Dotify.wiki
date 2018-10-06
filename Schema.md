@@ -120,8 +120,7 @@ column name     | data type | details
 `album_id`      | integer   | not null, indexed
 
 * index on ```[user_id, album_id]```
-* index on ```:album_id``` 
-<br>
+* index on ```album_id``` <br>
 ```follower_id``` references ```users``` <br>
 ```album_id``` references ```albums```
 --- 
