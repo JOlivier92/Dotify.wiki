@@ -7,7 +7,6 @@
               id: 1,
               username: "username",
               email: "email",
-              saved_songs:
               followed_playlists: [22, 14]
               followed_artists: [1, 33]
               followed_songs: [5, 12]
@@ -19,7 +18,6 @@
               id: 2,
               username: "other_username",
               email: "other_email",
-              saved_songs:
               followed_playlists: [23, 74, 192]
               followed_artists: [1, 33, 84]
               followed_songs: [5, 18, 443]
