@@ -7,20 +7,20 @@
               id: 1,
               username: "username",
               email: "email",
-              followed_playlists: [22, 14]
-              followed_artists: [1, 33]
-              followed_users: [2, 8, 41]
-              saved_songs: [23, 18]
+              followed_playlists: [22, 14],
+              followed_artists: [1, 33],
+              followed_users: [2, 8, 41],
+              saved_songs: [23, 18],
               saved_albums: [2, 19, 74]
          },
          2: {
               id: 2,
               username: "other_username",
               email: "other_email",
-              followed_playlists: [23, 74, 192]
-              followed_artists: [1, 33, 84]
-              followed_users: [2, 3, 4]
-              saved_songs: [23, 4, 1, 18]
+              followed_playlists: [23, 74, 192],
+              followed_artists: [1, 33, 84],
+              followed_users: [2, 3, 4],
+              saved_songs: [23, 4, 1, 18],
               saved_albums: [2, 3, 5]
          }
     },     
