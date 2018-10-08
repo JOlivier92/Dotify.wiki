@@ -73,6 +73,19 @@ column name     | data type | details
 ```song_id``` references ```songs```
 --- 
 
+## `follows`
+column name       | data type | details
+------------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`user_id`         | integer   | not null, indexed, foreign key
+`followed_id`     | integer   | not null, indexed, foreign key
+`followable_type` | string    | not null
+* polymorphic association from ```users``` to ```[users, playlists, artists]```
+* index on ```[user_id, followed_id, followable_type], unique: true```
+* index on ```followed_id```
+* ```user_id``` references ```users```
+* ```followable_type``` references either ```users``` or ```playlists``` or ```artists``` based on ```followable_type```
+---
 ## `followees_followers`
 column name     | data type | details
 ----------------|-----------|-----------------------
@@ -111,6 +124,19 @@ column name     | data type | details
 ```follower_id``` references ```users``` <br>
 ```artist_id``` references ```artists```
 --- 
+
+## `saves`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `           | integer   | not null, primary key
+`user_id`       | integer   | not null, indexed, foreign key
+`saveable_id`   | integer   | not null, indexed, foreign key
+`saveable_type` | string    | not null
+* polymorphic association from ```users``` to ```[albums, songs]```
+* index on ```[user_id, saveable_id, saveable_type], unique: true```
+* index on ```saveable_id```
+* ```user_id``` references ```users```
+* ```saveable_id``` references either ```albums``` or ```songs``` based on ```saveable_type```
 
 ## `albums_saves`
 column name     | data type | details
