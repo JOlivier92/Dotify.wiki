@@ -28,7 +28,6 @@
          1: {
           id: 1,
           title: "title",
-          album_id: 84,
           artist_id: 23,
           length: 125,
           plays: 28726,
@@ -36,7 +35,6 @@
           2: {
            id: 2,
            title: "other_title",
-           album_id: 854,
            artist_id: 232,
            length: 203,
            plays: 1574,
