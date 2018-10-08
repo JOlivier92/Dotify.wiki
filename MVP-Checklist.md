@@ -9,25 +9,25 @@
  - Adequate styling
  - Smooth, bug-free navigation
  - Adequate and appropriate seeds to demonstrate the feature
-### 5. Search (0.5 days)
+### 4. Search (0.5 days)
  - Give users the ability to search for songs, artists, and albums
  - Enable auto-complete (limit 10) so user can view available searches given the seed data
  - Adequate styling
  - Smooth, bug-free navigation
  - Adequate and appropriate seeds to demonstrate the feature
-### 6. Continuous Play While Navigating Site (0.5 days)
+### 5. Continuous Play While Navigating Site (0.5 days)
  - Enable users to listen to songs continuously while browsing the site
  - Create standard playback controller for play, pause, and the ability to skip around through a song
  - Adequate styling
  - Smooth, bug-free navigation
  - Adequate and appropriate seeds to demonstrate the feature
-### 7. Following playlists/Friending users (0.5 days)
+### 6. Following playlists/Friending users (0.5 days)
  - Give users the ability to follow different playlists and other users
  - Discover tab is filled with content based on user follows (optional)
- - Finish seeded data to include randomized users, playlists, and follows
  - Adequate styling
  - Smooth, bug-free navigation
- - Adequate and appropriate seeds to demonstrate the feature
+ - Adequate and appropriate seeds to demonstrate the feature - should have completed seeds for songs, albums, playlists, and users
+### 7. Finish Production README
 ---
 ## Bonus
 ### 8. Shuffle (0.5 days)
