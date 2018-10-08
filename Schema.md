@@ -81,10 +81,10 @@ column name       | data type | details
 `followable_id`   | integer   | not null, indexed, foreign key
 `followable_type` | string    | not null
 * polymorphic association from ```users``` to ```[users, playlists, artists]```
-* index on ```[user_id, followed_id, followable_type], unique: true```
-* index on ```followed_id```
+* index on ```[user_id, followable_id, followable_type], unique: true```
+* index on ```followable_id```
 * ```user_id``` references ```users```
-* ```followable_type``` references either ```users``` or ```playlists``` or ```artists``` based on ```followable_type```
+* ```followable_id``` references either ```users``` or ```playlists``` or ```artists``` based on ```followable_type```
 ---
 ## `followees_followers`
 column name     | data type | details
