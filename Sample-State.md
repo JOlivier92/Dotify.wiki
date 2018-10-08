@@ -79,7 +79,42 @@
            artistId: 28
            containedSongIds: [2, 10, 6, 46, 133, 224]
           }
-    }
+    },
+    follows: {
+          1:  {
+           id: 1,
+           user_id: 17
+           followable_id: 24
+           followable_type: "artist"
+          },
+          2:  {
+           id: 2,
+           user_id: 14,
+           followable_id: 17,
+           followable_type: "user"
+          },
+          3:  {
+           id: 3,
+           user_id 14,
+           followable_id: 928,
+           followable_type: "playlist"
+          }
+      },
+      saves: {
+           1: {
+            id: 1,
+            user_id: 12,
+            saveable_id: 824,
+            saveable_type: "song"
+           },
+           2: {
+            id: 2,
+            user_id: 14,
+            saveable_id: 21,
+            saveable_type: "album"
+           }
+      }
+    }  
   },
   ui: {
     loading: true/false
