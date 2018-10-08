@@ -113,8 +113,7 @@
             saveable_id: 21,
             saveable_type: "album"
            }
-      }
-    }  
+      }  
   },
   ui: {
     loading: true/false
