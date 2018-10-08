@@ -26,7 +26,8 @@
  - Discover tab is filled with content based on user follows (optional)
  - Adequate styling
  - Smooth, bug-free navigation
- - Adequate and appropriate seeds to demonstrate the feature - should have completed seeds for songs, albums, playlists, and users
+ - Adequate and appropriate seeds to demonstrate the feature
+    * Seeds should be completed at this point
 ### 7. Finish Production README
 ---
 ## Bonus
@@ -35,10 +36,8 @@
  - Will work in a given playlist or within a given album
  - Adequate styling
  - Smooth, bug-free navigation
- - Adequate and appropriate seeds to demonstrate the feature
 ### 9. Explore (1 day)
  - Implement an explore page, which will generate content based off of the genre of music most listened to
  - Will also implement a feature to generate content based off of random music in the database
  - Adequate styling
  - Smooth, bug-free navigation
- - Adequate and appropriate seeds to demonstrate the feature
