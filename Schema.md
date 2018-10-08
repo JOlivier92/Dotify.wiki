@@ -30,8 +30,8 @@ column name     | data type | details
 `length `       | integer | not null
 `plays `        | integer | not null, default 0
 `release_yr`    | integer | not null
-`artist_id `    | integer | not null, indexed
-`album_id `     | integer | not null, indexed
+`artist_id `    | integer | not null, indexed, foreign key
+`album_id `     | integer | not null, indexed, foreign key
 * index on ```title```
 * index on ```artist_id```
 * index on ```album_id``` <br>
@@ -44,7 +44,7 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id `           | integer   | not null, primary key
 `title  `       | string    | not null, indexed
-`artist_id `    | integer   | not null, indexed
+`artist_id `    | integer   | not null, indexed, foreign key
 * index on ```artist_id``` <br>
 ```artist_id``` references ```artists```
 --- 
@@ -54,7 +54,7 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id `           | integer   | not null, primary key
 `name`          | string    | not null, indexed
-`creator_id  `  | integer   | not null, indexed
+`creator_id  `  | integer   | not null, indexed, foreign key
 * index on ```name```
 * index on ```creator_id``` <br>
 ```creator_id``` references ```users```
@@ -64,8 +64,8 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `           | integer   | not null, primary key
-`playlist_id`   | integer   | not null, indexed
-`song_id`       | integer   | not null, indexed
+`playlist_id`   | integer   | not null, indexed, foreign key
+`song_id`       | integer   | not null, indexed, foreign key
 
 * index on ```[playlist_id, song_id]```
 * index on ```[song_id, playlist_id]``` <br>
@@ -77,8 +77,8 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `           | integer   | not null, primary key
-`follower_id`   | integer   | not null, indexed
-`followee_id`   | integer   | not null, indexed
+`follower_id`   | integer   | not null, indexed, foreign key
+`followee_id`   | integer   | not null, indexed, foreign key
 
 * index on ```[follower_id, followee_id]```
 * index on ```followee_id``` <br>
@@ -90,8 +90,8 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `           | integer   | not null, primary key
-`follower_id`   | integer   | not null, indexed
-`playlist_id`   | integer   | not null, indexed
+`follower_id`   | integer   | not null, indexed, foreign key
+`playlist_id`   | integer   | not null, indexed, foreign key
 
 * index on ```[playlist_id, follower_id]```
 * index on ```follower_id```<br>
@@ -103,8 +103,8 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `           | integer   | not null, primary key
-`follower_id`   | integer   | not null, indexed
-`artist_id`     | integer   | not null, indexed
+`follower_id`   | integer   | not null, indexed, foreign key
+`artist_id`     | integer   | not null, indexed, foreign key
 
 * index on ```follower_id```
 * index on ```artist_id``` <br>
@@ -116,8 +116,8 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `           | integer   | not null, primary key
-`follower_id`   | integer   | not null, indexed
-`album_id`      | integer   | not null, indexed
+`follower_id`   | integer   | not null, indexed, foreign key
+`album_id`      | integer   | not null, indexed, foreign key
 
 * index on ```[user_id, album_id]```
 * index on ```album_id``` <br>
@@ -129,8 +129,8 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `           | integer   | not null, primary key
-`follower_id`   | integer   | not null, indexed
-`song_id`       | integer   | not null, indexed
+`follower_id`   | integer   | not null, indexed, foreign key
+`song_id`       | integer   | not null, indexed, foreign key
 
 * index on ```[follower_id, song_id]```
 * index on ```song_id``` <br>
