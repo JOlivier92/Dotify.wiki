@@ -7,21 +7,11 @@
               id: 1,
               username: "username",
               email: "email",
-              followedPlaylists: [22, 14],
-              followedArtists: [1, 33],
-              followedUsers: [2, 8, 41],
-              savedSongs: [23, 18],
-              savedAlbums: [2, 19, 74]
          },
          2: {
               id: 2,
               username: "other_username",
               email: "other_email",
-              followedPlaylists: [23, 74, 192],
-              followedArtists: [1, 33, 84],
-              followedUsers: [2, 3, 4],
-              savedSongs: [23, 4, 1, 18],
-              savedAlbums: [2, 3, 5]
          }
     },     
     songs: {
